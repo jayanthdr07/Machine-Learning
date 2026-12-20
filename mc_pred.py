@@ -10,11 +10,10 @@ def random_policy():
 
 V = {}
 
-
 for s in range(env.observation_space.n):
     V[s] = 0.0
 
-alpha = 0.85
+alpha = 0.88
 gamma = 0.90
 num_eps = 50
 num_steps = 10
