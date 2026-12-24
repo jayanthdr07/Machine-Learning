@@ -5,10 +5,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_squared_error, r2_score
 
-# Fixed file path string and added raw string prefix
 data = pd.read_csv(r"C:\Users\20241CSE0404\Downloads\Salary_Data.csv")
 
-# Fixed missing quotation marks for print and display statements
 print("First Five records")
 display(data.head())
 
@@ -18,7 +16,6 @@ data.info()
 print("\nStatistical Summary")
 display(data.describe())
 
-# Fixed column name strings
 x = data[["YearsExperience"]]
 y = data["Salary"]
 
@@ -30,7 +27,6 @@ model = LinearRegression()
 model.fit(x_train, y_train)
 y_pred = model.predict(x_test)
 
-# Fixed print statement strings and commas
 print("\n--- Model Performance ---")
 print("Intercept:", model.intercept_)
 print("Coefficient:", model.coef_[0])
