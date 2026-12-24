@@ -20,8 +20,8 @@ x = data[["YearsExperience"]]
 y = data["Salary"]
 
 x_train, x_test, y_train, y_test = train_test_split(
-    x, y, test_size=0.30, random_state=42
-)
+    x, y, test_size=0.30, random_state=42)
+
 
 model = LinearRegression()
 model.fit(x_train, y_train)
@@ -32,6 +32,7 @@ print("Intercept:", model.intercept_)
 print("Coefficient:", model.coef_[0])
 print("Mean Squared Error (MSE):", mean_squared_error(y_test, y_pred))
 print("R-squared Score (R2):", r2_score(y_test, y_pred))
+
 plt.figure(figsize=(10, 6))
 plt.scatter(x_train, y_train, color="blue", label="Training Data")
 plt.scatter(x_test, y_test, color="green", label="Test Data")
