@@ -32,8 +32,6 @@ print("Intercept:", model.intercept_)
 print("Coefficient:", model.coef_[0])
 print("Mean Squared Error (MSE):", mean_squared_error(y_test, y_pred))
 print("R-squared Score (R2):", r2_score(y_test, y_pred))
-
-# Fixed color string names ('blue', 'green', 'red')
 plt.figure(figsize=(10, 6))
 plt.scatter(x_train, y_train, color="blue", label="Training Data")
 plt.scatter(x_test, y_test, color="green", label="Test Data")
